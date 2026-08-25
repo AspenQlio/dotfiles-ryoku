@@ -27,30 +27,30 @@
     {
       "type": "kernel",
       "key": " ",
-      "keyColor": "white"
+      "keyColor": "red"
     },
     {
       "type": "cpu",
       "key": " ",
-      "keyColor": "white",
+      "keyColor": "red",
       "format": "{}"
     },
     {
       "type": "memory",
       "key": " ",
-      "keyColor": "white",
+      "keyColor": "red",
       "format": "{used} of {total} [{percentage}]"
     },
     {
       "type": "packages",
       "format": "{} (pacman)",
       "key": " ",
-      "keyColor": "white"
+      "keyColor": "red"
     },
     {
       "type": "uptime",
       "key": " ",
-      "keyColor": "white"
+      "keyColor": "red"
     },
     "break",
     {

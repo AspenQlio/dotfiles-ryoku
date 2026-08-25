@@ -16,7 +16,7 @@
     {
       "type": "custom",
       "key": "|| 改善 ||",
-      "keyColor": "#71c8a6"
+      "keyColor": "red"
     },
     "break",
     {
@@ -50,7 +50,7 @@
     {
       "type": "uptime",
       "key": " ",
-      "keyColor": "white"
+      "keyColor": "red"
     },
     "break",
     {
