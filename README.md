@@ -47,3 +47,11 @@ cp .zshrc ~/ 2>/dev/null
 ## 📌 Notas Adicionales
 * Esta configuración está adaptada para funcionar con las herramientas predeterminadas de **Ryoku Linux**.
 * Si usas otra distribución de Arch Linux, asegúrate de tener instalados todos los paquetes mencionados en la lista de arriba.
+
+### 4. Fondo de Pantalla (Wallpaper)
+Se incluye el wallpaper temático de "Nothing" en la carpeta `Wallpapers/`.
+Para que `hyprpaper` lo detecte correctamente, debes copiarlo a tu carpeta de imágenes:
+```bash
+mkdir -p ~/Pictures/Wallpapers
+cp Wallpapers/* ~/Pictures/Wallpapers/
+```
