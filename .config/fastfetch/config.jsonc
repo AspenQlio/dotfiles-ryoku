@@ -16,7 +16,7 @@
     {
       "type": "custom",
       "key": "|| 改善 ||",
-      "keyColor": "white"
+      "keyColor": "red"
     },
     "break",
     {
@@ -45,12 +45,12 @@
       "type": "packages",
       "format": "{} (pacman)",
       "key": " ",
-      "keyColor": "red"
+      "keyColor": "white"
     },
     {
       "type": "uptime",
       "key": " ",
-      "keyColor": "red"
+      "keyColor": "white"
     },
     "break",
     {
